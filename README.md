@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Nitai Roy 👋
 
-<!--
-**nitai19/nitai19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **B.Tech in Computer Science & Engineering (2026)** — Camellia School of Engineering & Technology (MAKAUT) | **CGPA: 7.34**  
+📍 **Chinsurah, Hooghly / Kolkata, West Bengal, India** (Open to **Kolkata** & **Bengaluru**)  
+💼 **Open to Work:** Junior Web Developer | Software Engineer Trainee | IT / Technical Support Engineer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- **Web Technologies:** HTML5, CSS3, Responsive UI Design
+- **Programming Languages:** Java, Python (Basic), C
+- **Tools & Productivity:** Microsoft Office (Word, Excel), Troubleshooting, System Support
+- **Currently Learning:** JavaScript, SQL, Git & GitHub, React Basics
+
+---
+
+### 🚀 Featured Academic Project
+**E-Commerce Web Application (B.Tech Project-III — Grade: O / Outstanding)**
+- Collaborated in an academic team to build a full-flow e-commerce web platform featuring frontend storefront pages, backend logic, and payment gateway workflow.
+- Contributed to frontend UI components and module integration.
+
+---
+
+### 🌐 Connect With Me
+- 💼 **LinkedIn:** [linkedin.com/in/nitai-roy](https://www.linkedin.com/in/nitai-roy/)
+- 📧 **Email:** nitairoy1999@gmail.com
+- 🗣️ **Languages:** Bengali (Native), Hindi (Spoken), English (Working Proficiency)
